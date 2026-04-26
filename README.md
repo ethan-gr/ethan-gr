@@ -1,39 +1,30 @@
-# Hi everyone, I’m Ethan M.
-<img align="right" alt="GIF" height="160px" src="https://cdn.pixabay.com/animation/2022/10/31/12/27/12-27-35-711_512.gif" />
+# Ethan M. Galindo Raya
+<img align="right" alt="GIF" height="100px" src="https://cdn.pixabay.com/animation/2022/10/31/12/27/12-27-35-711_512.gif" />
 
-## About me:
-- :seedling: I'm an undergraduate student in genomic sciences at [LCG](https://www.lcg.unam.mx/) [CCG, UNAM](https://www.ccg.unam.mx/)
-- :test_tube: I'm currently research intern at [Freyre Lab](http://freyrelab.org/)
-- :telescope: I’m interested in, systems biology, synthetic biology, machine learning, etc.
-- 💞️ I’m willing to collaborate on whatever I could be of help.
-- 🏹 ethangr@lcg.unam.mx to get in touch
+:dna: Genomic Sciences | :computer: Bioinformatics | :bird: Conservation 
 
----
+Developing bioinformatics tools and projects for genomics applied to conservation.
 
-#### Languages I've worked with
-![C](https://img.shields.io/badge/-C-000000?style=flat&logo=coursera)
-![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=Python)
+## Focus Areas
+- **Computational Biology**: Bioinformatics tools development
+- **Conservation genomics**: Genomics for species restoration
+- **Machine Learning**: Predictive models for genomic data 
+
+## Stack overview
+
+![C](https://img.shields.io/badge/-C-black?style=flat&logo=coursera&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=Python&logoColor=python)
 ![R](https://img.shields.io/badge/-R-000000?style=flat&logo=R&logoColor=blue)
-
-#### Tools I've worked with
-![Git](https://img.shields.io/badge/-Git-000000?style=flat&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=flat&logo=github&logoColor=blueviol)
-![Linux](https://img.shields.io/badge/-Linux-000000?style=flat&logo=linux&logoColor=FCC624)
-![Powershell](http://img.shields.io/badge/-Powershell-000000?style=flat&logo=powershell&logoColor=ffffff)
-![Conda](https://img.shields.io/badge/-Conda-000000?style=flat&logo=Anaconda)
+![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=red)
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=fff)
+![Git](https://img.shields.io/badge/-Git-000000?style=flat&logo=git&logoColor=00AA)
+![Conda](https://img.shields.io/badge/-Conda-000000?style=flat&logo=Anaconda&logoColor=0A00A)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-000000?style=flat&logo=jupyter)
-![VS Code](http://img.shields.io/badge/-VS%20Code-000000?style=flat&logo=visual-studio-code&logoColor=blue)
-![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat&logo=markdown)
-![LaTeX](https://img.shields.io/badge/-LaTeX-000000?style=flat&logo=LaTeX&logoColor=008080)
-![Obsidian](https://img.shields.io/badge/-Obsidian-000000?style=flat&logo=obsidian&logoColor=483699)
-![Notion](https://img.shields.io/badge/-Notion-000000?style=flat&logo=notion)
-![Windows](http://img.shields.io/badge/-Windows-000000?style=flat&logo=windows&logoColor=ffffff)
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?logo=sphinx&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-000000?logo=latex&logoColor=white)
 
-
-#### Languages I'm willing to learn in the near future
-![C++](https://img.shields.io/badge/-C++-000000?style=flat&logo=c%2B%2B)
-![Julia](https://img.shields.io/badge/-Julia-000000?style=?style=for-the-badge&logo=julia)
-![Go](https://img.shields.io/badge/-Go-000000?style=?style=for-the-badge&logo=Go)
+## Connect 
+📧 etmagara.research@gmail.com | 📧 ethangr@lcg.unam.mx | 📧 ethan.galindo.raya@sund.ku.dk 
 
 <!---
 ethan-gr/ethan-gr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
