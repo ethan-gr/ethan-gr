@@ -1,14 +1,16 @@
-# Ethan M. Galindo Raya
+## Ethan M. Galindo Raya
 <img align="right" alt="GIF" height="100px" src="https://cdn.pixabay.com/animation/2022/10/31/12/27/12-27-35-711_512.gif" />
 
-:dna: Genomic Sciences | :computer: Bioinformatics | :bird: Conservation 
+:dna: Genomic Sciences | :computer: Computational Biology | :bird: Conservation 
 
 Developing bioinformatics tools and projects for genomics applied to conservation.
 
-## Focus Areas
-- **Computational Biology**: Bioinformatics tools development
-- **Conservation genomics**: Genomics for species restoration
-- **Machine Learning**: Predictive models for genomic data 
+## What I work on
+
+- :seedling:  **Conservation** — Genomic approaches to species management and restoration
+- :desktop_computer: **Software** — Tools and workflows for biological data
+- :abacus: **Machine Learning** — Predictive models and computational methods
+- :microscope: **Research** — Developing reproducible approaches to complex biological problems
 
 ## Stack overview
 
@@ -22,11 +24,13 @@ Developing bioinformatics tools and projects for genomics applied to conservatio
 ![Jupyter](https://img.shields.io/badge/-Jupyter-000000?style=flat&logo=jupyter)
 ![Sphinx](https://img.shields.io/badge/Sphinx-000000?logo=sphinx&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-000000?logo=latex&logoColor=white)
+![Snakemake](https://img.shields.io/badge/Snakemake-000000?style=flat&logo=snakemake&logoColor=4CAF50)
 
-## Connect 
-📧 etmagara.research@gmail.com | 📧 ethangr@lcg.unam.mx | 📧 ethan.galindo.raya@sund.ku.dk 
+
+## Contact
+
+- 📧 etmagara.research@gmail.com
 
 <!---
-ethan-gr/ethan-gr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+Snakemake badge has no shields.io logo :C
 --->
